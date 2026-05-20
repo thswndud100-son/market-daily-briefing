@@ -1,1 +1,1 @@
-# crypto-daily-briefing
+# market-daily-briefing
